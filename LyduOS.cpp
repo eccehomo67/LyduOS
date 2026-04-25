@@ -86,7 +86,7 @@ int main() {
             system("sleep 1");
 
             cout << "LyduOS stopped.\n";
-            cout << "Goodbye Dev\n";
+            cout << "Goodbye\n";
             break;
         }
 
