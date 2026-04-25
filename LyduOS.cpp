@@ -19,7 +19,7 @@ void boot() {
     cout << "Loading applications...\n";
     system("sleep 1");
 
-    cout << "\nWelcome Dev\n";
+    cout << "\nWelcome\n";
     cout << "LyduOS 1.0 (jackalope)\n\n";
 }
 
