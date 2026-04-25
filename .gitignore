@@ -1,0 +1,10 @@
+lyduos
+*.o
+
+# datos generados
+LyduOSbeta/system/chat_history.txt
+LyduOSbeta/system/mail/
+LyduOSbeta/system/logs.txt
+
+# cache
+*.cache
